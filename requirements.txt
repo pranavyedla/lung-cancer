@@ -1,0 +1,38 @@
+# Lung Cancer Detection & Classification — Requirements
+# Install with:  pip install -r requirements.txt
+
+# Specify PyTorch index for Windows CUDA support (CUDA 12.4 is compatible with your 13.2 driver)
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# Core deep learning
+# Note: Native Windows GPU support for TensorFlow ended in 2.10. 
+# Either use WSL2, or you can use Keras 3 with the PyTorch backend!
+tensorflow>=2.15
+keras>=3.0
+tensorboard>=2.15
+
+# GPU-accelerated PyTorch (required by YOLOv8 for GPU on Windows)
+torch>=2.2.0
+torchvision
+torchaudio
+
+# YOLOv8
+ultralytics>=8.2
+
+# Image processing
+opencv-python>=4.8
+Pillow>=10.0
+
+# Data & evaluation
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.11
+
+# Visualisation
+matplotlib>=3.7
+seaborn>=0.12
+
+# Utilities
+tqdm>=4.66
+pyyaml>=6.0
+flask>=3.0

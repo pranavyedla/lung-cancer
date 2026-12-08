@@ -1,0 +1,8 @@
+names:
+- Bengin cases
+- Malignant cases
+- Normal cases
+nc: 3
+path: X:\P\datasets\lung_detection
+train: images/train
+val: images/val
